@@ -1,0 +1,43 @@
+{
+ "id": "w347",
+ "repo": "soejimataneomishokan-okisamagokafuate",
+ "repository": "https://github.com/boku-kai/soejimataneomishokan-okisamagokafuate",
+ "title": "副島種臣書簡 大木様御家扶宛",
+ "writer": "副島種臣",
+ "script": "行書・草書",
+ "era": "明治",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/12849254",
+   "title": "副島種臣書簡　大木様御家扶宛",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/12849254",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12849254/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12849254/images/003.jpg",
+     "thumb": "ndl/12849254/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/12849254/R0000003",
+     "width": 8825,
+     "height": 4097,
+     "rect": [
+      2700,
+      160,
+      4300,
+      3060
+     ]
+    }
+   ]
+  }
+ ]
+}
